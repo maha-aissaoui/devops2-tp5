@@ -50,5 +50,6 @@ export function filterCours(
 }
 
 export function sortBySession(cours: Cours[]): Cours[] {
-  return [...cours].sort((a, b) => a.session - b.session);
+  return [...cours].sort((a, b) => b.session - a.session);
 }
+
